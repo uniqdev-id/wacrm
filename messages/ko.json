@@ -2081,12 +2081,12 @@
     },
     "appearance": {
       "title": "화면 설정",
-      "description": "앱 전체에서 사용할 모드와 강조 색상을 설정합니다. 이 기기에 저장되며, 바로 적용되니 자유롭게 시도해보세요.",
+      "description": "앱 전체에서 사용할 표시 모드를 설정합니다. UNIQ 앰버 색상이 자동으로 적용되며 이 기기에 저장됩니다.",
       "mode": "모드",
       "colorMode": "색상 모드",
       "useMode": "{mode} 모드 사용",
       "active": "사용 중",
-      "accentColor": "강조 색상",
+      "accentColor": "브랜드 색상",
       "useTheme": "{name} 테마 사용",
       "themeId": "테마 ID: {id}",
       "modes": {
@@ -2094,25 +2094,9 @@
         "dark": "다크"
       },
       "themes": {
-        "violet": {
-          "name": "바이올렛",
-          "tagline": "자신감에 경쾌함을 더한 기본 테마입니다."
-        },
-        "emerald": {
-          "name": "에메랄드",
-          "tagline": "성장과 메시징을 떠올리게 하면서 WhatsApp의 녹색과는 차별화했습니다."
-        },
-        "cobalt": {
-          "name": "코발트",
-          "tagline": "기업용 앱에 어울리는 깔끔하고 차분한 파란색입니다."
-        },
-        "amber": {
-          "name": "앰버",
-          "tagline": "따뜻하고 친근한 분위기로 중소기업 팀에 잘 어울립니다."
-        },
-        "rose": {
-          "name": "로즈",
-          "tagline": "소비자 브랜드, 크리에이터, 라이프스타일에 어울리는 대담하고 현대적인 색상입니다."
+        "uniq": {
+          "name": "UNIQ",
+          "tagline": "현대 비즈니스를 위한 운영 체제."
         }
       }
     },

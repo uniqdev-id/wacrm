@@ -2081,12 +2081,12 @@
     },
     "appearance": {
       "title": "Aparência",
-      "description": "Defina o modo e a cor de destaque usados no app. As preferências são salvas neste dispositivo e aplicadas imediatamente.",
+      "description": "Defina o modo de exibição usado no app. O acento âmbar da UNIQ é aplicado automaticamente e salvo neste dispositivo.",
       "mode": "Modo",
       "colorMode": "Modo de cor",
       "useMode": "Usar o modo {mode}",
       "active": "Ativo",
-      "accentColor": "Cor de destaque",
+      "accentColor": "Acento da marca",
       "useTheme": "Usar o tema {name}",
       "themeId": "ID do tema: {id}",
       "modes": {
@@ -2094,25 +2094,9 @@
         "dark": "escuro"
       },
       "themes": {
-        "violet": {
-          "name": "Violeta",
-          "tagline": "O padrão — transmite confiança com um toque descontraído."
-        },
-        "emerald": {
-          "name": "Esmeralda",
-          "tagline": "Evoca crescimento e aplicativos de mensagens, sem copiar o verde do WhatsApp."
-        },
-        "cobalt": {
-          "name": "Azul-cobalto",
-          "tagline": "Um azul sóbrio e tranquilo para aplicativos empresariais."
-        },
-        "amber": {
-          "name": "Âmbar",
-          "tagline": "Acolhedor e simpático — ideal para equipes de pequenas e médias empresas."
-        },
-        "rose": {
-          "name": "Rosa",
-          "tagline": "Marcante e moderno — para marcas de consumo, criadores de conteúdo e estilo de vida."
+        "uniq": {
+          "name": "UNIQ",
+          "tagline": "O sistema operacional para negócios modernos."
         }
       }
     },

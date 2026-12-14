@@ -2081,12 +2081,12 @@
     },
     "appearance": {
       "title": "Appearance",
-      "description": "Set the mode and accent colour used across the app. Saved to this device — try it, it changes live.",
+      "description": "Set the display mode used across the app. The UNIQ amber accent is applied automatically and saved to this device.",
       "mode": "Mode",
       "colorMode": "Color mode",
       "useMode": "Use {mode} mode",
       "active": "Active",
-      "accentColor": "Accent color",
+      "accentColor": "Brand accent",
       "useTheme": "Use {name} theme",
       "themeId": "Theme id: {id}",
       "modes": {
@@ -2094,25 +2094,9 @@
         "dark": "dark"
       },
       "themes": {
-        "violet": {
-          "name": "Violet",
-          "tagline": "The default — confident, slightly playful."
-        },
-        "emerald": {
-          "name": "Emerald",
-          "tagline": "Growth-coded, nods at messaging without copying WhatsApp green."
-        },
-        "cobalt": {
-          "name": "Cobalt",
-          "tagline": "Clean B2B-SaaS blue — calm and product-y."
-        },
-        "amber": {
-          "name": "Amber",
-          "tagline": "Warm and friendly — feels good for SMB teams."
-        },
-        "rose": {
-          "name": "Rose",
-          "tagline": "Bold and modern — D2C, creator-economy, lifestyle."
+        "uniq": {
+          "name": "UNIQ",
+          "tagline": "The Operating System for Modern Business."
         }
       }
     },

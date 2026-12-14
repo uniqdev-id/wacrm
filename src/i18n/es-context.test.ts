@@ -24,7 +24,7 @@ describe('Spanish messages in their UI context', () => {
     const t = translator('Settings.appearance');
     expect(t('useMode', { mode: t('modes.light') })).toContain('claro');
     expect(t('useMode', { mode: t('modes.dark') })).toContain('oscuro');
-    expect(t('themes.cobalt.name')).toBe('Azul cobalto');
+    expect(t('themes.uniq.name')).toBe('UNIQ');
   });
 
   it('formats dates and elapsed durations in Spanish', () => {
